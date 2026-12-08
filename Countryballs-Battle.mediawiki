@@ -1,0 +1,6 @@
+
+Core Gameplay & Goal
+35-Wave Survival: You pick from 70 different countryballs (stronger ones cost more coins and hit harder) or upload your own custom logo, then defend your turf through 35 progressively harder waves of enemies—including a zombie infection outbreak during waves 15–20.
+Combat & Controls: You move with WASD / Arrow keys, aim with your mouse, and blast enemies with guns. When low on ammo, you can swing a sword (F) for melee, chop trees with an axe (C) to farm wood coins, or build defensive blocks (B) mid-fight.
+Survival Mechanics: Beyond combat, you have to manage Health, Food, and Water bars by collecting drops. Weather and terrain also play a role—you will freeze in snow biomes without buying a coat, lose water faster in deserts, and have to flee to high ground when a flood hits after wave 10.
+Land & Sea Exploration: Stepping into water puts you onto a boat to cross seas, you have to watch out sharks and icebergs,and bears on land.    
